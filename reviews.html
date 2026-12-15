@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецензии - Gamer Base</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+       <header class="header container">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo"></a>
+
+            <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="header__nav" id="headerNav">
+                <a href="index.html" class="header__link sansation-regular">Главная</a>
+                <a href="registration/index.html" class="header__link sansation-regular">Написать обзор</a>
+                <a href="reviews.html" class="header__link sansation-regular">Игровые рецензии</a>
+                <a href="registration/index.html" class="header__btn sansation-regular">Войти в профиль</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <div class="page-title press-start-2p-regular">Рецензии</div>
+
+        <div class="reviews-top-bar">
+            <div class="reviews-top-search">
+                <input type="text" class="search-box sansation-regular" placeholder="Поиск">
+            </div>
+            <div class="reviews-top-tabs">
+                <button class="pill-btn sansation-light">Пользователи</button>
+                <button class="pill-btn sansation-light">Критики</button>
+            </div>
+        </div>
+
+        <div class="reviews-layout">
+            <!-- Левый сайдбар -->
+            <aside class="reviews-sidebar">
+                <div class="sidebar-box">
+                    <h3 class="press-start-2p-regular">Фильтры</h3>
+                    <button class="pill-btn sansation-light">Жанры</button>
+                    <button class="pill-btn sansation-light">Платформы</button>
+                    <button class="pill-btn sansation-light">Введите год</button>
+                </div>
+                <div class="sidebar-box">
+                    <a href="registration/index.html" class="pill-btn sansation-light">Написать Отзыв</a>
+                </div>
+            </aside>
+
+            <!-- Список рецензий -->
+            <section class="reviews-main">
+                <!-- Рецензия 1 -->
+                <div class="review-item">
+                    <div class="review-user sansation-light">Пользователь: FReC</div>
+                    <div class="review-row">
+                        <img src="img/amid_evil.png" alt="AMID EVIL" class="review-banner">
+                        <div class="review-game-info sansation-light">
+                            <h4 class="sansation-bold">AMID EVIL</h4>
+                            <span>ДАТА ВЫХОДА<br>20 июн. 2019 г.</span>
+                        </div>
+                        <div class="review-text-box sansation-light">
+                            Бодрая, очень приятная игра.
+Неожиданно красивая и красочная. 
+Прям очень понравилось в этом плане.
+Локации - одна лучше другой. Врагов много, все разные.
+                        </div>
+                        <div class="review-score press-start-2p-regular">
+                            оценка <span>8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Рецензия 2 -->
+                <div class="review-item">
+                    <div class="review-user sansation-light">Пользователь: Dimitry</div>
+                    <div class="review-row">
+                        <img src="img/black_mesa.png" alt="Black Mesa" class="review-banner">
+                        <div class="review-game-info sansation-light">
+                            <h4 class="sansation-bold">Black Mesa</h4>
+                            <span>ДАТА ВЫХОДА<br>6 мар. 2020 г.</span>
+                        </div>
+                        <div class="review-text-box sansation-light">
+                           Абсолютно не жалею что купил игру за полную стоимость. Этот шедевр является примером как нужно делать ремейки.
+                        </div>
+                        <div class="review-score press-start-2p-regular">
+                            оценка <span>10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Рецензия 3 -->
+                <div class="review-item">
+                    <div class="review-user sansation-light">Пользователь: Doom Slayer</div>
+                    <div class="review-row">
+                        <img src="img/queens_domain.png" alt="Queen's Domain" class="review-banner">
+                        <div class="review-game-info sansation-light">
+                            <h4 class="sansation-bold">Queen's Domain</h4>
+                            <span>ДАТА ВЫХОДА<br>30 окт. 2026 г.</span>
+                        </div>
+                        <div class="review-text-box sansation-light">
+                            Очень интересное приключение, в котором хочется исследовать каждый уголок мира. Сам мир игры полон секретов, необычных находок, интересных боссов и уникального оружия.
+                        </div>
+                        <div class="review-score press-start-2p-regular">
+                            оценка <span>9</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+          <footer class="footer container">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <span class="footer__label sansation-light">Страницы</span>
+                <div class="footer__links sansation-light">
+                    <a href="index.html">Главная</a>
+                    <a href="registration/index.html">Написать обзор</a>
+                    <a href="reviews.html">Игровые рецензии</a>
+                </div>
+            </div>
+            <div class="footer__col footer__col--right sansation-light">
+                <a href="#">Мой профиль</a>
+                <span class="footer__copy">ОАО legend</span>
+            </div>
+        </div>
+    </footer>
+    <script src="js/header.js"></script>
+</body>
+</html>

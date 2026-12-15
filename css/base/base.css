@@ -1,0 +1,52 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #050505;
+    color: #ffffff;
+    font-family: "Sansation", sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-inline: 40px;
+}
+
+main, .main-container {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    flex: 1;
+}
+
+.div1, .div6 { grid-column: 1 / -1; }
+.div2, .div4 { grid-column: 1; }
+.div3, .div5 { grid-column: 2; }
+
+@media (max-width: 900px) {
+    .parent { grid-template-columns: 1fr; }
+    .div1, .div2, .div3, .div4, .div5, .div6 { grid-column: 1; }
+}

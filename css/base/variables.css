@@ -1,0 +1,25 @@
+:root {
+    --color-primary: #111111;
+    --color-primary-hover: #2F2F2F;
+    --color-text: #FFFFFF;
+    --color-bg: #050505;
+
+    --font-family-base: "Sansation", system-ui, sans-serif;
+    --font-size-sm: 12px;
+    --font-size-md: 15px;
+    --font-size-lg: 28px;
+    --font-size-xlg: 32px;
+    --font-size-xl: 38px;
+    --font-size-2xl: 64px;
+    --line-height-tight: 1.2;
+    --line-height-base: 1.5;
+
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 32px;
+    --space-xl: 64px;
+
+    --container-width: 1720px;
+    --container-padding: 100px;
+}

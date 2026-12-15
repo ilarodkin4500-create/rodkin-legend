@@ -1,0 +1,3 @@
+.container { width: 100%; max-width: var(--container-width); margin: 0 auto; padding-inline: var(--container-padding); }
+@media (max-width: 1400px) { .container { padding-inline: 40px; } }
+@media (max-width: 768px) { .container { padding-inline: 20px; } }

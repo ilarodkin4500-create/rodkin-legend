@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Gamer Base</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="registration-container">
+        <div class="form-card">
+            <h1 class="form-title press-start-2p-regular">Создание аккаунта</h1>
+            <p class="form-subtitle sansation-light">Зарегистрируйтесь, чтобы продолжить</p>
+
+            <form id="registrationForm" novalidate>
+                <div class="form-group">
+                    <label for="name" class="sansation-regular">Имя</label>
+                    <input type="text" id="name" placeholder="Введите имя" class="sansation-regular">
+                    <span class="error-message sansation-light" id="error-name"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="sansation-regular">Электронная почта</label>
+                    <input type="text" id="email" placeholder="user@example.com" class="sansation-regular">
+                    <span class="error-message sansation-light" id="error-email"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="login" class="sansation-regular">Логин</label>
+                    <input type="text" id="login" placeholder="Ваш логин" class="sansation-regular">
+                    <span class="hint sansation-light">5-16 символов: латинские буквы и цифры. Начните с буквы.</span>
+                    <span class="error-message sansation-light" id="error-login"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="language" class="sansation-regular">Родной язык</label>
+                    <select id="language" class="sansation-regular">
+                        <option value="" disabled selected>Выберите язык</option>
+                        <option value="russian">Русский</option>
+                        <option value="english">Английский</option>
+                        <option value="german">Немецкий</option>
+                        <option value="french">Французский</option>
+                    </select>
+                    <span class="error-message sansation-light" id="error-language"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password" class="sansation-regular">Пароль</label>
+                    <input type="password" id="password" placeholder="Введите пароль" class="sansation-regular">
+                    <span class="hint sansation-light">От 8 до 30 символов, минимум одна цифра.</span>
+                    <span class="error-message sansation-light" id="error-password"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword" class="sansation-regular">Повтор пароля</label>
+                    <input type="password" id="confirmPassword" placeholder="Повторите пароль" class="sansation-regular">
+                    <span class="error-message sansation-light" id="error-confirmPassword"></span>
+                </div>
+
+                <button type="submit" class="btn-submit sansation-bold">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

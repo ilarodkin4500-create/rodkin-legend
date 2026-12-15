@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тирлист - Gamer Base</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+       <header class="header container">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo"></a>
+
+            <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="header__nav" id="headerNav">
+                <a href="index.html" class="header__link sansation-regular">Главная</a>
+                <a href="registration/index.html" class="header__link sansation-regular">Написать обзор</a>
+                <a href="reviews.html" class="header__link sansation-regular">Игровые рецензии</a>
+                <a href="registration/index.html" class="header__btn sansation-regular">Войти в профиль</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <div class="top-title-bar press-start-2p-regular">Тирлист</div>
+
+        <div class="tierlist-container">
+            <div class="tier-row">
+                <div class="tier-label tier-s press-start-2p-regular">S</div>
+                <div class="tier-dropzone" data-tier="S"></div>
+            </div>
+            <div class="tier-row">
+                <div class="tier-label tier-a press-start-2p-regular">A</div>
+                <div class="tier-dropzone" data-tier="A"></div>
+            </div>
+            <div class="tier-row">
+                <div class="tier-label tier-b press-start-2p-regular">B</div>
+                <div class="tier-dropzone" data-tier="B"></div>
+            </div>
+            <div class="tier-row">
+                <div class="tier-label tier-c press-start-2p-regular">C</div>
+                <div class="tier-dropzone" data-tier="C"></div>
+            </div>
+            <div class="tier-row">
+                <div class="tier-label tier-d press-start-2p-regular">D</div>
+                <div class="tier-dropzone" data-tier="D"></div>
+            </div>
+        </div>
+
+        <!-- Нижняя панель с играми -->
+        <div class="game-pool-bar">
+            <input type="text" class="search-input sansation-regular" placeholder="Поиск">
+            <div class="pool-games">
+                <img src="img/SMB.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/cyberpunk.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/LoP.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/Heavyrain.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/Spiderman.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/silksong.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/Limbo.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/Newvegas.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/Terka.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/Assasins.png" class="draggable-game" draggable="true" alt="Game">
+                <img src="img/SR2.png" class="draggable-game" draggable="true" alt="Game">
+            </div>
+        </div>
+    </main>
+
+          <footer class="footer container">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <span class="footer__label sansation-light">Страницы</span>
+                <div class="footer__links sansation-light">
+                    <a href="index.html">Главная</a>
+                    <a href="registration/index.html">Написать обзор</a>
+                    <a href="reviews.html">Игровые рецензии</a>
+                </div>
+            </div>
+            <div class="footer__col footer__col--right sansation-light">
+                <a href="#">Мой профиль</a>
+                <span class="footer__copy">ОАО legend</span>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/tierlist.js"></script>
+    <script src="js/header.js"></script>
+</body>
+</html>

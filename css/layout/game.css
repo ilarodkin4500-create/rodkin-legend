@@ -1,0 +1,59 @@
+.page-content {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.game-info-card {
+    background-color: var(--color-primary);
+    border-radius: 24px;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    min-height: 520px;
+    flex: 1;
+}
+
+.game-info-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 60%;
+}
+
+.game-title { font-size: 36px; margin-bottom: 30px; }
+.game-specs { color: #aaa; font-size: 16px; line-height: 1.9; }
+.game-specs span { color: #fff; }
+.game-rating { font-size: 22px; margin-top: 40px; }
+.rating-value { color: #00ff00; margin-left: 12px; font-size: 26px; }
+
+.game-cover-img {
+    width: 380px;
+    height: auto;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+.game-roles-card {
+    background-color: var(--color-primary);
+    border-radius: 24px;
+    padding: 40px;
+    text-align: center;
+    min-height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.game-roles-card h2 { font-size: 28px; }
+
+@media (max-width: 768px) {
+    .game-info-card { flex-direction: column-reverse; padding: 24px; min-height: auto; }
+    .game-info-left { max-width: 100%; }
+    .game-title { font-size: 24px; }
+    .game-cover-img { width: 100%; max-width: 300px; margin: 0 auto; }
+}

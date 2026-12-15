@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+.sansation-light { font-family: "Sansation", sans-serif; font-weight: 300; }
+.sansation-regular { font-family: "Sansation", sans-serif; font-weight: 400; }
+.sansation-bold { font-family: "Sansation", sans-serif; font-weight: 700; }
+.press-start-2p-regular { font-family: "Press Start 2P", system-ui; font-weight: 400; }

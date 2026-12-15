@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обсуждения - Gamer Base</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+      <header class="header container">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo"></a>
+
+            <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="header__nav" id="headerNav">
+                <a href="index.html" class="header__link sansation-regular">Главная</a>
+                <a href="registration/index.html" class="header__link sansation-regular">Написать обзор</a>
+                <a href="reviews.html" class="header__link sansation-regular">Игровые рецензии</a>
+                <a href="registration/index.html" class="header__btn sansation-regular">Войти в профиль</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <div class="page-title press-start-2p-regular">Обсуждения</div>
+
+        <div class="discussions-layout">
+            <!-- Левый сайдбар -->
+            <aside class="discussions-sidebar">
+                <div class="sidebar-box">
+                    <input type="text" class="search-box sansation-regular" placeholder="Поиск">
+                </div>
+                <div class="sidebar-box">
+                    <a href="#" class="pill-btn sansation-light">создать новое обсуждение</a>
+                </div>
+            </aside>
+
+            <!-- Основной блок -->
+            <section class="discussions-main">
+                <!-- Игра 1: Brotato -->
+                <div class="discussion-group">
+                    <div class="discussion-game-header">
+                        <img src="img/brotato.png" alt="Brotato" class="discussion-game-banner">
+                        <span class="discussion-game-title sansation-bold">Brotato</span>
+                        <div class="discussion-game-count sansation-light">
+                            6,153<br>обсуждений
+                        </div>
+                    </div>
+                    <div class="discussion-topics">
+                        <div class="discussion-topic-row">
+                            <a href="#" class="topic-pill sansation-light">Which characters benefit from Mecha more than Mutation?</a>
+                            <span class="topic-time sansation-light">5 час. назад</span>
+                        </div>
+                        <div class="discussion-topic-row">
+                            <a href="#" class="topic-pill sansation-light">Nightmare Environmental Bullet Damage</a>
+                            <span class="topic-time sansation-light">3 час. назад</span>
+                        </div>
+                        <div class="discussion-topic-row">
+                            <a href="#" class="topic-pill sansation-light">Summoner character is unplayable</a>
+                            <span class="topic-time sansation-light">12 дек. в 11:24</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Игра 2: Terraria -->
+                <div class="discussion-group">
+                    <div class="discussion-game-header">
+                        <img src="img/terraria.png" alt="Terraria" class="discussion-game-banner">
+                        <span class="discussion-game-title sansation-bold">Terraria</span>
+                        <div class="discussion-game-count sansation-light">
+                            328,058<br>обсуждений
+                        </div>
+                    </div>
+                    <div class="discussion-topics">
+                        <div class="discussion-topic-row">
+                            <a href="#" class="topic-pill sansation-light">ФИГУРНЫЕ КОНЬКИ ГДЕ ОНИ?!</a>
+                            <span class="topic-time sansation-light">5 час. назад</span>
+                        </div>
+                        <div class="discussion-topic-row">
+                            <a href="#" class="topic-pill sansation-light">Скачайте коню или гет fixed boy</a>
+                            <span class="topic-time sansation-light">19 час. назад</span>
+                        </div>
+                        <div class="discussion-topic-row">
+                            <a href="#" class="topic-pill sansation-light">German Players?</a>
+                            <span class="topic-time sansation-light">Только что</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+          <footer class="footer container">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <span class="footer__label sansation-light">Страницы</span>
+                <div class="footer__links sansation-light">
+                    <a href="index.html">Главная</a>
+                    <a href="registration/index.html">Написать обзор</a>
+                    <a href="reviews.html">Игровые рецензии</a>
+                </div>
+            </div>
+            <div class="footer__col footer__col--right sansation-light">
+                <a href="#">Мой профиль</a>
+                <span class="footer__copy">ОАО legend</span>
+            </div>
+        </div>
+    </footer>
+<script src="js/header.js"></script>
+</body>
+</html>

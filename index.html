@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamer Base</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+       <header class="header container">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo"></a>
+
+            <!-- Кнопка бургера (видна только на мобильных) -->
+            <button class="header__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="header__nav" id="headerNav">
+                <a href="index.html" class="header__link sansation-regular">Главная</a>
+                <a href="registration/index.html" class="header__link sansation-regular">Написать обзор</a>
+                <a href="reviews.html" class="header__link sansation-regular">Игровые рецензии</a>
+                <a href="registration/index.html" class="header__btn sansation-regular">Войти в профиль</a>
+            </nav>
+        </div>
+    </header>
+    <!-- Hero -->
+    <section class="hero container">
+        <h1 class="hero__title press-start-2p-regular">gamer base</h1>
+        <p class="hero__subtitle sansation-light">
+            Ваш портал в игровой мир, узнавайте о новинках, пишите или читайте<br>
+            рецензии, составляйте тирлист и открывайте для себя новое.
+        </p>
+    </section>
+
+        <!-- Сетка карточек -->
+    <main class="container main-container">
+        <div class="parent">
+            
+            <!-- 1. Рандомайзер -> game.html -->
+            <a href="game.html" class="div1 card">
+                <div class="card__content">
+                    <span class="card__label sansation-light">Случайная игра</span>
+                    <h2 class="card__title press-start-2p-regular">рандомайзер</h2>
+                </div>
+                <img src="img/dice.png" alt="Dice" class="card__img card__img--dice">
+            </a>
+
+            <!-- 2. Обсуждения -> discussions.html -->
+            <a href="discussions.html" class="div2 card">
+                <div class="card__content">
+                    <span class="card__label sansation-light">Спросите что-то о вашей любимой игре</span>
+                    <h2 class="card__title press-start-2p-regular">обсуждения</h2>
+                </div>
+                <img src="img/box.png" alt="Box" class="card__img card__img--box">
+            </a>
+
+            <!-- 3. Рейтинг игр -> top-games.html -->
+            <a href="topGames.html" class="div3 card">
+                <div class="card__content">
+                    <span class="card__label sansation-light">Кто же будет первым?</span>
+                    <h2 class="card__title press-start-2p-regular">рейтинг игр</h2>
+                </div>
+                <img src="img/fire.png" alt="Fire" class="card__img card__img--fire">
+            </a>
+
+            <!-- 4. Тирлист -> tierlist.html -->
+            <a href="tierlist.html" class="div4 card">
+                <div class="card__content">
+                    <span class="card__label sansation-light">Это точно 5 мин...</span>
+                    <h2 class="card__title press-start-2p-regular">тирлист</h2>
+                </div>
+                <img src="img/crown.png" alt="Crown" class="card__img card__img--crystal">
+            </a>
+
+            <!-- 5. Достижения -> achievements.html -->
+            <a href="achievements.html" class="div5 card">
+                <div class="card__content">
+                    <span class="card__label sansation-light">Ваши заслуги</span>
+                    <h2 class="card__title press-start-2p-regular">достижения</h2>
+                </div>
+                <img src="img/chest.png" alt="Chest" class="card__img card__img--trophy">
+            </a>
+
+            <!-- 6. Игровые рецензии -> reviews.html -->
+            <a href="reviews.html" class="div6 card card--large">
+                <div class="card__content card__content--reviews">
+                    <span class="card__label sansation-light">Интересно мнение о любимой игре?</span>
+                    <h2 class="card__title press-start-2p-regular">Игровые<br>рецензии</h2>
+                    <p class="card__text sansation-light">Обзоры на игры от пользователей и критиков, узнай плюсы и минусы, интересные аспекты и др.</p>
+                    <span class="btn btn--primary sansation-regular">Читать рецензии</span>
+                </div>
+                
+                <!-- Сетка обложек -->
+                <div class="games-grid">
+                    <img src="img/dark_souls.png" alt="Dark Souls" class="game-cover">
+                    <img src="img/portal.png" alt="portal" class="game-cover">
+                    <img src="img/RE4.png" alt="Resident Evil" class="game-cover">
+                    <img src="img/kingdomcome.png" alt="Kingdom Come" class="game-cover">
+                    <img src="img/StS2.png" alt="Slay the Spire" class="game-cover">
+                    <img src="img/balatro.png" alt="Balatro" class="game-cover">
+                    <img src="img/witcher.png" alt="Witcher" class="game-cover">
+                    <img src="img/stardewvalley.png" alt="Stardew Valley" class="game-cover">
+                    <img src="img/mwc.png" alt="My Winter Car" class="game-cover">
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+    <!-- Подвал -->
+       <footer class="footer container">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <span class="footer__label sansation-light">Страницы</span>
+                <div class="footer__links sansation-light">
+                    <a href="index.html">Главная</a>
+                    <a href="registration/index.html">Написать обзор</a>
+                    <a href="reviews.html">Игровые рецензии</a>
+                </div>
+            </div>
+            <div class="footer__col footer__col--right sansation-light">
+                <a href="#">Мой профиль</a>
+                <span class="footer__copy">ОАО legend</span>
+            </div>
+        </div>
+    </footer>
+    <script src="js/header.js"></script>
+</body>
+</html>

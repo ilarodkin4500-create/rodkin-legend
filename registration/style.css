@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+.sansation-light { font-family: "Sansation", sans-serif; font-weight: 300; }
+.sansation-regular { font-family: "Sansation", sans-serif; font-weight: 400; }
+.sansation-bold { font-family: "Sansation", sans-serif; font-weight: 700; }
+.press-start-2p-regular { font-family: "Press Start 2P", system-ui; font-weight: 400; }
+
+:root {
+    --color-primary: #111111;
+    --color-bg: #050505;
+    --color-text: #FFFFFF;
+    --color-text-muted: #888888;
+    --color-error: #ff4d4d;
+    --color-border: #333333;
+    --color-input-bg: #1A1A1A;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    display: flex; justify-content: center; align-items: center;
+    min-height: 100vh; padding: 20px;
+}
+
+.form-card {
+    background-color: var(--color-primary);
+    padding: 40px; border-radius: 24px;
+    width: 100%; max-width: 500px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.form-title { font-size: 20px; margin-bottom: 12px; text-align: center; text-transform: lowercase; }
+.form-subtitle { color: var(--color-text-muted); text-align: center; font-size: 14px; margin-bottom: 30px; }
+
+.form-group { margin-bottom: 20px; display: flex; flex-direction: column; }
+.form-group label { font-size: 14px; margin-bottom: 8px; color: #ccc; }
+
+.form-group input, .form-group select {
+    background-color: var(--color-input-bg);
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    padding: 14px 16px; border-radius: 12px;
+    font-size: 14px; outline: none;
+    transition: border-color 0.3s ease;
+}
+.form-group input::placeholder { color: #555; }
+.form-group input:focus, .form-group select:focus { border-color: #666; }
+
+.hint { font-size: 11px; color: var(--color-text-muted); margin-top: 6px; }
+.error-message { color: var(--color-error); font-size: 12px; margin-top: 6px; display: none; }
+.input-error { border-color: var(--color-error) !important; }
+
+.btn-submit {
+    width: 100%; background-color: #2a2a2a; color: var(--color-text);
+    border: none; padding: 16px; border-radius: 12px;
+    font-size: 14px; cursor: pointer; transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+.btn-submit:hover { background-color: #444; }

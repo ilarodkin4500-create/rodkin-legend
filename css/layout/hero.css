@@ -1,0 +1,20 @@
+.hero {
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 60px;
+}
+
+.hero__title {
+    font-size: clamp(48px, 6vw, 80px); 
+    color: #FFFFFF;
+    margin-bottom: 30px;
+    letter-spacing: 4px;
+}
+
+.hero__subtitle {
+    font-size: 22px; 
+    color: #AAAAAA;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+}

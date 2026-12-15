@@ -1,0 +1,188 @@
+
+.tierlist-container {
+    background-color: #111111;
+    border-radius: 24px;
+    padding: 35px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0; 
+    min-height: 540px;
+    flex: 1 0 auto;
+}
+
+
+.tier-row {
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    border-radius: 0;
+    overflow: visible;
+    min-height: 90px;
+    flex: 1;
+}
+
+/* Буквы S, A, B, C, D слева */
+.tier-label {
+    width: 95px;         
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 46px;      
+    line-height: 1;
+    background-color: transparent;
+    flex-shrink: 0;
+}
+
+.tier-s { background-color: transparent; color: #ff3333; }
+.tier-a { background-color: transparent; color: #ff8800; }
+.tier-b { background-color: transparent; color: #ffd600; }
+.tier-c { background-color: transparent; color: #2bd92b; }
+.tier-d { background-color: transparent; color: #2b2bff; }
+
+.tier-dropzone {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 0;
+    min-height: 79px;
+    overflow-x: auto;
+    background-color: transparent;
+    border-radius: 14px;
+    transition: background-color 0.2s;
+}
+
+
+.tier-dropzone.drag-over {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+.tier-dropzone img {
+    width: 79px;
+    height: 79px;
+    min-width: 79px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: grab;
+    background-color: #2a2a2a;
+    display: block;
+}
+
+/* --- НИЖНЯЯ ПАНЕЛЬ С ПОИСКОМ И ИГРАМИ --- */
+.game-pool-bar {
+    background-color: #111111;
+    border-radius: 24px;
+    padding: 16px 24px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+.search-input {
+    width: 130px;
+    height: 38px;
+    background-color: #2a2a2a;
+    border: none;
+    padding: 0 16px;
+    border-radius: 20px;
+    color: #fff;
+    outline: none;
+    font-size: 13px;
+    text-align: center;
+    flex-shrink: 0;
+    transition: background 0.3s;
+}
+
+.search-input::placeholder {
+    color: #aaa;
+}
+
+.search-input:focus {
+    background-color: #383838;
+}
+
+.pool-games {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 2px 0;
+    flex: 1;
+    scrollbar-width: thin;
+    scrollbar-color: #333 transparent;
+}
+
+.pool-games::-webkit-scrollbar,
+.tier-dropzone::-webkit-scrollbar {
+    height: 6px;
+}
+
+.pool-games::-webkit-scrollbar-track,
+.tier-dropzone::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.pool-games::-webkit-scrollbar-thumb,
+.tier-dropzone::-webkit-scrollbar-thumb {
+    background-color: #333;
+    border-radius: 10px;
+}
+
+.pool-games::-webkit-scrollbar-thumb:hover,
+.tier-dropzone::-webkit-scrollbar-thumb:hover {
+    background-color: #555;
+}
+
+.pool-games img {
+    width: 79px;
+    height: 79px;
+    min-width: 79px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: grab;
+    background-color: #2a2a2a;
+    display: block;
+    transition: transform 0.2s;
+}
+
+.pool-games img:hover {
+    transform: scale(1.05);
+}
+
+.pool-games img.dragging,
+.tier-dropzone img.dragging {
+    opacity: 0.4;
+    cursor: grabbing;
+}
+
+.pool-games.drag-over {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .tierlist-container {
+        padding: 20px;
+    }
+    .game-pool-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+    .search-input {
+        width: 100%;
+        text-align: left;
+    }
+    .tier-label {
+        width: 65px;
+        font-size: 30px;  
+    }
+    .pool-games img,
+    .tier-dropzone img {
+        width: 64px;
+        height: 64px;
+        min-width: 64px;
+    }
+}
